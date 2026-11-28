@@ -1,0 +1,17 @@
+{
+  "channel": "@applemarket26",
+  "approved": true,
+  "topic_id": "app-discovery-source-poll",
+  "kind": "poll",
+  "parse_mode": "plain",
+  "pin": false,
+  "publish_at": "2026-11-28T20:00:00+03:00",
+  "text": "📲 Как вы чаще всего находите новые приложения для iPhone?",
+  "options": [
+    "Ищу в App Store",
+    "По совету друзей",
+    "Из соцсетей и обзоров",
+    "Смотрю подборки и рекомендации",
+    "Почти не ставлю новые"
+  ]
+}
