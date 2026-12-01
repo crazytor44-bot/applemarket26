@@ -1,0 +1,17 @@
+{
+  "channel": "@applemarket26",
+  "approved": true,
+  "topic_id": "headphone-form-factor-poll",
+  "kind": "poll",
+  "parse_mode": "plain",
+  "pin": false,
+  "publish_at": "2026-12-01T20:00:00+03:00",
+  "text": "🎧 Какими наушниками вы пользуетесь чаще всего?",
+  "options": [
+    "Внутриканальными",
+    "Вкладышами",
+    "Полноразмерными",
+    "Проводными",
+    "Почти не пользуюсь"
+  ]
+}
