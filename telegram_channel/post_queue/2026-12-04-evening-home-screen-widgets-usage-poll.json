@@ -1,0 +1,16 @@
+{
+  "channel": "@applemarket26",
+  "approved": true,
+  "topic_id": "home-screen-widgets-usage-poll",
+  "kind": "poll",
+  "parse_mode": "plain",
+  "pin": false,
+  "publish_at": "2026-12-04T20:00:00+03:00",
+  "text": "🧩 Есть ли у вас виджеты на экране «Домой»?",
+  "options": [
+    "Нет, только приложения",
+    "Один-два",
+    "Три и больше",
+    "Пробую и потом убираю"
+  ]
+}
