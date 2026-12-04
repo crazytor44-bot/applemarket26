@@ -19,12 +19,16 @@ document.addEventListener('DOMContentLoaded', () => {
   const fields = ['memory','color','region'].map(key => document.querySelector('#product-' + key));
   const title = document.querySelector('#product-title').textContent.trim();
   const swatches = document.querySelector('#color-swatches');
-  const chat = new URL(write.href);
+  const chatUrl = write.href.split('?')[0];
   function updateDraft() {
-    const details = fields.map(field => field.selectedOptions[0]?.textContent.trim()).filter(Boolean);
-    chat.searchParams.set('text', 'Здравствуйте! Подскажите, пожалуйста, есть ли в наличии ' +
-      [title, ...details].join(', ') + '?');
-    write.href = chat.toString();
+    const labels = fields.map(field => field.selectedOptions[0]?.textContent.trim());
+    const [memory, color, region] = labels;
+    const product = [title, memory, color].filter(Boolean).join(', ');
+    const delivery = region?.replace(/^\p{Regional_Indicator}{2}\s*/u, '')
+      .replace(/\s*·\s*/g, ', ').replace(/\s*\+\s*/g, ' и ');
+    const draft = 'Здравствуйте! Есть ли в наличии ' + product +
+      (delivery ? ' (' + delivery + ')' : '') + '?';
+    write.href = chatUrl + '?text=' + encodeURIComponent(draft);
   }
   fields.forEach(field => field.addEventListener('change', updateDraft));
   swatches?.addEventListener('click', updateDraft);
