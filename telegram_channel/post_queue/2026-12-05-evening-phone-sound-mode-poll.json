@@ -1,0 +1,16 @@
+{
+  "channel": "@applemarket26",
+  "approved": true,
+  "topic_id": "phone-sound-mode-poll",
+  "kind": "poll",
+  "parse_mode": "plain",
+  "pin": false,
+  "publish_at": "2026-12-05T20:00:00+03:00",
+  "text": "🔔 В каком режиме ваш смартфон находится чаще всего?",
+  "options": [
+    "Со звуком",
+    "Только вибрация",
+    "Без звука",
+    "Меняю по ситуации"
+  ]
+}
