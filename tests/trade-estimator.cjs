@@ -106,14 +106,17 @@ for (const phrase of [
 ]) assert(html.includes(phrase), "Missing Trade-in integration: " + phrase);
 assert(html.includes("без регистрации") || html.includes("Без регистрации"));
 const form = read("assets/trade-request.js");
-assert(form.includes("tel:+79383119888") && !form.includes("wa.me"),
-  "Trade-in contact must use a phone call without WhatsApp data transfer");
+assert(form.includes("https://t.me/+79383119888?text=") && form.includes("encodeURIComponent") &&
+       !form.includes("tel:") && !form.includes("wa.me"),
+  "Trade-in form should open only a URL-encoded draft in the shop's direct Telegram chat");
+assert(html.includes('href="tel:+79383119888">Позвонить в магазин') &&
+       html.includes('>Написать в Telegram'), "Plain phone fallback must be independent of chat");
 const ui = read("assets/trade-estimator.js");
 assert(ui.includes("quote.range.text") && ui.includes('out.reset.addEventListener'));
 assert(ui.includes('out.cta.addEventListener') && ui.includes('scrollIntoView'));
 assert(!ui.includes('method: "POST"') && !ui.includes("localStorage"),
   "Appraisal does not store customer data");
-// Conversion landing must preserve the existing calculator and lead form without external messenger transfer.
+// Conversion landing must preserve the existing calculator and lead form with explicit customer-controlled contact actions.
 const landingCss = read("assets/trade-landing.css");
 for (const phrase of [
   'class="trade-landing-hero"', 'id="trade-landing-title"',
