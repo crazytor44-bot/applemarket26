@@ -1,0 +1,16 @@
+{
+  "channel": "@applemarket26",
+  "approved": true,
+  "topic_id": "purchase-payment-method-poll",
+  "kind": "poll",
+  "parse_mode": "plain",
+  "pin": false,
+  "publish_at": "2026-12-07T20:00:00+03:00",
+  "text": "💳 Как вы чаще всего оплачиваете покупки?",
+  "options": [
+    "Смартфоном",
+    "Банковской картой",
+    "Наличными",
+    "По ситуации"
+  ]
+}
