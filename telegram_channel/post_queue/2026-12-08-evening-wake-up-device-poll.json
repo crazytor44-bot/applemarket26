@@ -1,0 +1,16 @@
+{
+  "channel": "@applemarket26",
+  "approved": true,
+  "topic_id": "wake-up-device-poll",
+  "kind": "poll",
+  "parse_mode": "plain",
+  "pin": false,
+  "publish_at": "2026-12-08T20:00:00+03:00",
+  "text": "⏰ Что обычно будит вас по утрам?",
+  "options": [
+    "Будильник на смартфоне",
+    "Умные часы",
+    "Обычный будильник",
+    "Просыпаюсь сам(а)"
+  ]
+}
