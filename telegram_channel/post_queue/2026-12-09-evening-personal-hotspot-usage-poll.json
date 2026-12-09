@@ -1,0 +1,16 @@
+{
+  "channel": "@applemarket26",
+  "approved": true,
+  "topic_id": "personal-hotspot-usage-poll",
+  "kind": "poll",
+  "parse_mode": "plain",
+  "pin": false,
+  "publish_at": "2026-12-09T20:00:00+03:00",
+  "text": "📡 Как часто вы используете iPhone в режиме модема?",
+  "options": [
+    "Часто — это мой запасной интернет",
+    "Иногда, когда нет Wi‑Fi",
+    "Очень редко",
+    "Никогда не использую"
+  ]
+}
