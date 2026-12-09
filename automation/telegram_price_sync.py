@@ -400,10 +400,24 @@ def save_products(source: str, products: list[dict], path: Path = CATALOG_PATH) 
     path.write_text(updated, encoding="utf-8")
 
 
-def _status_meta(old_meta: str, available: bool) -> str:
-    base = re.sub(r"\s*·\s*(?:Наличие.*|Нет в наличии.*|Срок.*)$", "", old_meta or "", flags=re.I).strip(" ·")
-    status = "Наличие уточняйте перед покупкой" if available else "Нет в наличии"
-    return f"{base} · {status}" if base else status
+_STATUS_LABELS = {
+    "в наличии",
+    "в пути",
+    "нет в наличии",
+    "наличие уточняйте",
+    "наличие уточняйте перед покупкой",
+    "наличие и сроки получения уточняйте перед покупкой",
+}
+
+
+def _status_meta(old_meta: str, *, available: bool, transit: bool = False) -> str:
+    notes = [part.strip() for part in (old_meta or "").split("·")]
+    notes = [part for part in notes if part and part.casefold() not in _STATUS_LABELS]
+    # "В пути" is an active supplier offer. An unavailable offer can still
+    # carry the last batch's transit flag; don't advertise it as on the way.
+    status = ("Нет в наличии" if not available else
+              "В пути" if transit else "Наличие уточняйте перед покупкой")
+    return " · ".join([status, *notes])
 
 
 def update_home_prices(products: list[dict], path: Path = HOME_PATH) -> int:
@@ -484,7 +498,11 @@ def update_detail_pages(products: list[dict]) -> int:
                               "preorder", "notes", "transit", "groupKey", "page", "color", "region"):
                     if field in fresh:
                         item[field] = fresh[field]
-                item["meta"] = _status_meta(old.get("meta", ""), fresh.get("available", True) is not False)
+                item["meta"] = _status_meta(
+                    old.get("meta", ""),
+                    available=fresh.get("available", True) is not False,
+                    transit=fresh.get("transit", False) is True,
+                )
                 refreshed.append(item)
                 seen.add(str(fresh.get("id")))
 

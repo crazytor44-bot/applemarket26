@@ -1,4 +1,6 @@
-import copy, tempfile, unittest
+import copy, json, tempfile, unittest
+from unittest.mock import patch
+import telegram_price_sync as sync
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from telegram_price_sync import category_for, markup_for, merge_products, normal_key, parse_price_text, update_home_prices, update_yml, yml_product_url
@@ -138,5 +140,36 @@ class PriceSyncTests(unittest.TestCase):
         self.assertTrue(offers[3].findtext("url").startswith("https://applemarket26.ru/catalog/?q="))
         self.assertTrue(all(x.findtext("url").startswith("https://applemarket26.ru/")
                             for x in offers))
+
+    def test_detail_sync_replaces_stale_status_and_keeps_variant(self):
+        for previous, available, transit, expected in (
+            ("В наличии · eSIM · Цена обновляется автоматически",
+             False, False, "Нет в наличии · eSIM · Цена обновляется автоматически"),
+            ("В пути · eSIM · Нет в наличии",
+             True, False, "Наличие уточняйте перед покупкой · eSIM"),
+            ("Нет в наличии · eSIM", True, True, "В пути · eSIM"),
+            ("В пути · eSIM", False, True, "Нет в наличии · eSIM"),
+        ):
+            with self.subTest(previous=previous, available=available, transit=transit), tempfile.TemporaryDirectory() as folder:
+                root = Path(folder)
+                path = root / "iphone-17-pro-max" / "index.html"
+                path.parent.mkdir()
+                old = {"id": "test", "name": "Silver", "price": 143000,
+                       "photo": "/silver.jpg", "meta": previous}
+                path.write_text('<script id="product-data" type="application/json">'
+                                + json.dumps({"variants": [old]}, ensure_ascii=False)
+                                + '</script>', encoding="utf-8")
+                fresh = {"id": "test", "name": "Silver", "price": 143000,
+                         "page": "/iphone-17-pro-max/", "available": available, "transit": transit}
+                with patch.object(sync, "ROOT", root):
+                    self.assertEqual(sync.update_detail_pages([fresh]), 1)
+                    self.assertEqual(sync.update_detail_pages([fresh]), 0)
+                data = sync.DETAIL_DATA_RE.search(path.read_text(encoding="utf-8")).group(2)
+                variants = json.loads(data)["variants"]
+                self.assertEqual(len(variants), 1)
+                self.assertEqual(variants[0]["id"], "test")
+                self.assertEqual(variants[0]["meta"], expected)
+                self.assertEqual(variants[0]["price"], 143000)
+                self.assertEqual(variants[0]["photo"], "/silver.jpg")
 
 if __name__ == "__main__": unittest.main()
