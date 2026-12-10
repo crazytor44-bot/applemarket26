@@ -1,0 +1,16 @@
+{
+  "channel": "@applemarket26",
+  "approved": true,
+  "topic_id": "airdrop-usage-frequency-poll",
+  "kind": "poll",
+  "parse_mode": "plain",
+  "pin": false,
+  "publish_at": "2026-12-10T20:00:00+03:00",
+  "text": "📲 Как часто вы передаёте файлы через AirDrop?",
+  "options": [
+    "Почти каждый день",
+    "Несколько раз в месяц",
+    "Очень редко",
+    "Никогда не использую"
+  ]
+}
