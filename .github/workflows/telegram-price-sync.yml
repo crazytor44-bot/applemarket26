@@ -1,6 +1,6 @@
 name: Telegram price sync
 on:
-  # Scheduled twice per local slot for reliability; forced 2026-12-10 22:59 MSK.
+  # Scheduled twice per local slot for reliability; forced 2026-12-11 11:02 MSK.
   schedule:
     - cron: '7 8,12,15,17,20 * * *'
     - cron: '37 8,12,15,17,20 * * *'
@@ -72,8 +72,6 @@ jobs:
           TELEGRAM_API_ID: ${{ secrets.TELEGRAM_API_ID }}
           TELEGRAM_API_HASH: ${{ secrets.TELEGRAM_API_HASH }}
           TELEGRAM_SESSION: ${{ secrets.TELEGRAM_SESSION }}
-          TELEGRAM_CHANNEL: iCenter Stavropol
-          MIN_PRICE_ITEMS: '20'
         shell: bash
         run: |
           git config user.name 'github-actions[bot]'
