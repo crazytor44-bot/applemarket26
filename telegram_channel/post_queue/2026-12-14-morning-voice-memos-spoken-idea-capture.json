@@ -1,0 +1,12 @@
+{
+  "channel": "@applemarket26",
+  "approved": true,
+  "topic_id": "voice-memos-spoken-idea-capture",
+  "kind": "photo",
+  "parse_mode": "plain",
+  "pin": false,
+  "publish_at": "2026-12-14T09:00:00+03:00",
+  "photo_repository_path": "telegram_channel/media/editorial-auto-2026-11-09-voice-memos-quick-recording.jpg",
+  "photo_git_blob_sha": "f4b91b2a33b96d992bae2b88c8a7ded647a9017c",
+  "text": "🎙 Когда мысль быстрее клавиатуры\n\nЕсли идея появилась в дороге или между делами, запишите её голосом в приложении «Диктофон». Сразу произнесите не только саму мысль, но и контекст: для какой задачи она нужна и что сделать следующим шагом.\n\nПосле записи дайте файлу понятное название — так заметка не потеряется среди случайных аудио и её будет проще найти позже.\n\n📍 А Маркет, Ставрополь, Тухачевского, 16"
+}
