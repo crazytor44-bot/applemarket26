@@ -1,0 +1,16 @@
+{
+  "channel": "@applemarket26",
+  "approved": true,
+  "topic_id": "mobile-gaming-frequency-poll",
+  "kind": "poll",
+  "parse_mode": "plain",
+  "pin": false,
+  "publish_at": "2026-12-17T20:00:00+03:00",
+  "text": "🎮 Как часто вы играете на смартфоне?",
+  "options": [
+    "Каждый день",
+    "Несколько раз в неделю",
+    "Иногда",
+    "Не играю"
+  ]
+}
