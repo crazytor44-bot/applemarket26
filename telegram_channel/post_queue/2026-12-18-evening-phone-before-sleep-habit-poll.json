@@ -1,0 +1,16 @@
+{
+  "channel": "@applemarket26",
+  "approved": true,
+  "topic_id": "phone-before-sleep-habit-poll",
+  "kind": "poll",
+  "parse_mode": "plain",
+  "pin": false,
+  "publish_at": "2026-12-18T20:00:00+03:00",
+  "text": "🌙 За сколько до сна вы обычно откладываете смартфон?",
+  "options": [
+    "Прямо перед сном",
+    "За 15–30 минут",
+    "За час или раньше",
+    "Всегда по-разному"
+  ]
+}
