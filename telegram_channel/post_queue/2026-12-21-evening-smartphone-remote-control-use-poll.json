@@ -1,0 +1,16 @@
+{
+  "channel": "@applemarket26",
+  "approved": true,
+  "topic_id": "smartphone-remote-control-use-poll",
+  "kind": "poll",
+  "parse_mode": "plain",
+  "pin": false,
+  "publish_at": "2026-12-21T20:00:00+03:00",
+  "text": "📺 Используете ли вы смартфон как пульт?",
+  "options": [
+    "Да, регулярно",
+    "Иногда",
+    "Пробовал один-два раза",
+    "Никогда"
+  ]
+}
