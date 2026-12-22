@@ -1,0 +1,16 @@
+{
+  "channel": "@applemarket26",
+  "approved": true,
+  "topic_id": "voice-call-frequency-poll",
+  "kind": "poll",
+  "parse_mode": "plain",
+  "pin": false,
+  "publish_at": "2026-12-22T20:00:00+03:00",
+  "text": "📞 Как часто вы звоните обычным голосовым звонком?",
+  "options": [
+    "Каждый день",
+    "Несколько раз в неделю",
+    "Редко",
+    "Почти всегда пишу"
+  ]
+}
