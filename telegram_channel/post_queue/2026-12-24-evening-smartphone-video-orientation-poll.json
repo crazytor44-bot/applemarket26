@@ -1,0 +1,16 @@
+{
+  "channel": "@applemarket26",
+  "approved": true,
+  "topic_id": "smartphone-video-orientation-poll",
+  "kind": "poll",
+  "parse_mode": "plain",
+  "pin": false,
+  "publish_at": "2026-12-24T20:00:00+03:00",
+  "text": "🎬 Как вы чаще снимаете видео на смартфон?",
+  "options": [
+    "Вертикально",
+    "Горизонтально",
+    "Зависит от сюжета",
+    "Почти не снимаю видео"
+  ]
+}
