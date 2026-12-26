@@ -1,0 +1,12 @@
+{
+  "channel": "@applemarket26",
+  "approved": true,
+  "topic_id": "wet-connector-no-charge",
+  "kind": "photo",
+  "parse_mode": "plain",
+  "pin": false,
+  "publish_at": "2026-12-26T09:00:00+03:00",
+  "photo_repository_path": "telegram_channel/media/editorial-auto-2026-11-23-wet-connector-no-charge.jpg",
+  "photo_git_blob_sha": "a32ae269bdf0b0a0dbfba5138a66f822194404c1",
+  "text": "💧 iPhone обнаружил жидкость? Отсоедините кабель\n\nОтключите кабель от телефона и адаптера. Оставьте iPhone и кабель в сухом месте, где свободно циркулирует воздух. Проверять зарядку снова стоит не раньше чем через 30 минут. Если предупреждение вернулось, дайте разъёму и кабелю больше времени: полное высыхание может занять до суток.\n\nНе сушите разъём горячим воздухом, не вставляйте в него салфетку и не кладите телефон в рис.\n\nСправка Apple: https://support.apple.com/ru-ru/102643"
+}
