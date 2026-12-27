@@ -1,0 +1,17 @@
+{
+  "channel": "@applemarket26",
+  "approved": true,
+  "topic_id": "film-viewing-device-poll",
+  "kind": "poll",
+  "parse_mode": "plain",
+  "pin": false,
+  "publish_at": "2026-12-27T20:00:00+03:00",
+  "text": "🍿 На каком экране вы чаще смотрите фильмы и сериалы?",
+  "options": [
+    "На телевизоре",
+    "На ноутбуке или мониторе",
+    "На планшете",
+    "На смартфоне",
+    "Почти не смотрю"
+  ]
+}
