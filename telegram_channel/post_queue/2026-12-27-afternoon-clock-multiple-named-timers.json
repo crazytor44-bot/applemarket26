@@ -1,0 +1,10 @@
+{
+  "channel": "@applemarket26",
+  "approved": true,
+  "topic_id": "clock-multiple-named-timers",
+  "kind": "text",
+  "parse_mode": "plain",
+  "pin": false,
+  "publish_at": "2026-12-27T15:00:00+03:00",
+  "text": "⏱ Два блюда — два таймера на одном iPhone\n\nОткройте «Часы» → «Таймеры» и запустите первый отсчёт. Затем нажмите «+», задайте время для второго и запустите его. Оба будут идти одновременно.\n\nДайте таймерам имена, например «Овощи» и «Печенье». Тогда по сигналу сразу понятно, что пора проверить.\n\nСправка Apple: https://support.apple.com/ru-ru/guide/iphone/iph8241d6b2a/27/ios/27"
+}
