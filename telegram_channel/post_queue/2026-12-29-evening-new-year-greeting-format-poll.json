@@ -1,0 +1,16 @@
+{
+  "channel": "@applemarket26",
+  "approved": true,
+  "topic_id": "new-year-greeting-format-poll",
+  "kind": "poll",
+  "parse_mode": "plain",
+  "pin": false,
+  "publish_at": "2026-12-29T20:00:00+03:00",
+  "text": "🎄 Какое новогоднее поздравление вам приятнее получить?",
+  "options": [
+    "Личное текстовое сообщение",
+    "Голосовое сообщение",
+    "Короткое видео",
+    "Звонок"
+  ]
+}
