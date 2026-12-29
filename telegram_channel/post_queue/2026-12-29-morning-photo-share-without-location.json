@@ -1,0 +1,12 @@
+{
+  "channel": "@applemarket26",
+  "approved": true,
+  "topic_id": "photo-share-without-location",
+  "kind": "photo",
+  "parse_mode": "plain",
+  "pin": false,
+  "publish_at": "2026-12-29T09:00:00+03:00",
+  "photo_repository_path": "telegram_channel/media/editorial-auto-2026-12-29-photo-share-without-location.jpg",
+  "photo_git_blob_sha": "c3e4ba85011c3687fd6b5f2295e6a02d7216eeb3",
+  "text": "📍 Как отправить фото без координат\n\nХотите поделиться снимком, но не раскрывать место съёмки? В приложении «Фото» на iPhone выберите снимок, нажмите «Поделиться» → «Параметры» и выключите «Геопозиция». Затем отправьте фото как обычно.\n\nКоординаты не уйдут вместе со снимком, но адрес или узнаваемый ориентир, если они видны, останутся в кадре.\n\nСправка Apple: https://support.apple.com/ru-ru/guide/personal-safety/ips0d7a5df82/web"
+}
