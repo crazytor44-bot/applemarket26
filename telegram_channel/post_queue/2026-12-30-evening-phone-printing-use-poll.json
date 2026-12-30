@@ -1,0 +1,17 @@
+{
+  "channel": "@applemarket26",
+  "approved": true,
+  "topic_id": "phone-printing-use-poll",
+  "kind": "poll",
+  "parse_mode": "plain",
+  "pin": false,
+  "publish_at": "2026-12-30T20:00:00+03:00",
+  "text": "🖨 Что вы чаще всего печатаете со смартфона?",
+  "options": [
+    "Документы и бланки",
+    "Фотографии",
+    "Билеты и брони",
+    "Печатаю с компьютера",
+    "Почти ничего не печатаю"
+  ]
+}
