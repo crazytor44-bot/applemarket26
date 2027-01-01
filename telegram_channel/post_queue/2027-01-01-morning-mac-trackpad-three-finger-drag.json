@@ -1,0 +1,12 @@
+{
+  "channel": "@applemarket26",
+  "approved": true,
+  "topic_id": "mac-trackpad-three-finger-drag",
+  "kind": "photo",
+  "parse_mode": "plain",
+  "pin": false,
+  "publish_at": "2027-01-01T09:00:00+03:00",
+  "photo_repository_path": "telegram_channel/media/editorial-auto-2027-01-01-mac-trackpad-three-finger-drag.jpg",
+  "photo_git_blob_sha": "bb69031e94263d0db0bcde714c81b38a98de9451",
+  "text": "👆 Как перетащить окно на Mac без щелчка\n\nНа Mac с трекпадом Force Touch откройте «Системные настройки» → «Универсальный доступ» → «Управление указателем» → «Параметры трекпада». Включите перетягивание и выберите стиль «Перетягивание тремя пальцами».\n\nДля проверки наведите указатель на верхнюю часть окна и проведите тремя пальцами по трекпаду. Окно сдвинется без нажатия. Названия пунктов могут различаться в зависимости от версии macOS.\n\nСправка Apple: https://support.apple.com/ru-ru/102341"
+}
