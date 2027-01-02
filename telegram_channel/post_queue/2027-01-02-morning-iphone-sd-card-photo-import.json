@@ -1,0 +1,12 @@
+{
+  "channel": "@applemarket26",
+  "approved": true,
+  "topic_id": "iphone-sd-card-photo-import",
+  "kind": "photo",
+  "parse_mode": "plain",
+  "pin": false,
+  "publish_at": "2027-01-02T09:00:00+03:00",
+  "photo_repository_path": "telegram_channel/media/editorial-auto-2027-01-02-iphone-sd-card-photo-import.jpg",
+  "photo_git_blob_sha": "e7e31ed875ee66809b35f4c7765ad1dac7fb81b1",
+  "text": "📷 Снимки с фотоаппарата — прямо на iPhone\n\nЧтобы перенести несколько кадров с SD-карты, компьютер не нужен. Подключите к iPhone совместимый кардридер, вставьте карту и откройте «Фото». В новых версиях iOS найдите карту в разделе «Устройства» на вкладке «Коллекции». В старых версиях откройте вкладку «Импорт».\n\nОтметьте нужные снимки и импортируйте их. Если iPhone предложит удалить файлы с карты, выберите сохранение исходников, пока не убедитесь, что все нужные кадры скопировались.\n\nСправка Apple: https://support.apple.com/ru-ru/118280"
+}
